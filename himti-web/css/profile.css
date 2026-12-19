@@ -1,0 +1,94 @@
+/* ========================================
+   PROFILE PAGE (tambahan, taruh setelah style.css)
+======================================== */
+
+.page-header {
+    padding: 160px 8% 90px;
+    background: linear-gradient(120deg, var(--dark-navy), var(--primary-green));
+    color: var(--white);
+    text-align: center;
+}
+
+.page-header .section-label { color: #8FE0BD; letter-spacing: 3px; font-size: 12px; font-weight: 800; }
+.page-header h1 { font-size: clamp(36px, 5vw, 60px); margin: 15px 0; letter-spacing: -1px; }
+.page-header p { max-width: 620px; margin: auto; line-height: 1.8; font-size: 15px; color: rgba(255,255,255,.85); }
+
+.profile-section { padding: 95px 7%; }
+.profile-section.alt { background: var(--soft-green); }
+.profile-container { max-width: 1200px; margin: auto; }
+
+.profile-heading { text-align: center; margin-bottom: 50px; }
+.profile-heading h2 { font-size: clamp(30px, 4vw, 42px); color: var(--dark-navy); margin-top: 12px; }
+.profile-heading p { color: var(--text-gray); margin-top: 12px; font-size: 15px; }
+
+/* ---------- BPH ---------- */
+.bph-lead { display: flex; justify-content: center; margin-bottom: 30px; }
+.bph-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+
+.person-card {
+    background: var(--white);
+    border: 1px solid var(--light-gray);
+    border-radius: 16px;
+    padding: 30px 22px;
+    text-align: center;
+    transition: .3s;
+}
+.person-card:hover { transform: translateY(-6px); box-shadow: 0 15px 35px rgba(16,43,80,.10); }
+
+.person-card.featured {
+    width: 100%; max-width: 380px;
+    background: var(--dark-navy); color: var(--white);
+    border: none; padding: 40px 28px;
+}
+
+.avatar {
+    width: 84px; height: 84px; margin: 0 auto 18px;
+    border-radius: 50%; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, var(--primary-green), var(--accent-blue));
+    color: var(--white); font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 28px;
+}
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
+.person-card.featured .avatar { width: 104px; height: 104px; font-size: 34px; border: 3px solid #8FE0BD; }
+
+.role { display: block; font-size: 11px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: var(--primary-green); margin-bottom: 8px; }
+.person-card.featured .role { color: #8FE0BD; }
+.person-card h3 { font-size: 20px; color: var(--dark-navy); }
+.person-card.featured h3 { color: var(--white); font-size: 24px; }
+
+/* ---------- DIVISI ---------- */
+.division-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+.div-card {
+    background: var(--white);
+    border-radius: 16px;
+    border-top: 4px solid var(--primary-green);
+    padding: 30px 26px;
+    box-shadow: 0 8px 25px rgba(16,43,80,.06);
+}
+.div-card:nth-child(even) { border-top-color: var(--accent-blue); }
+
+.div-icon {
+    width: 48px; height: 48px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--soft-green); color: var(--primary-green); font-size: 20px; margin-bottom: 16px;
+}
+.div-card h3 { font-size: 20px; color: var(--dark-navy); margin-bottom: 20px; line-height: 1.3; }
+
+.div-head { padding: 14px 16px; background: var(--soft-green); border-radius: 10px; margin-bottom: 18px; }
+.div-head small { display: block; font-size: 10px; font-weight: 800; letter-spacing: 1.5px; color: var(--primary-green); text-transform: uppercase; }
+.div-head strong { font-size: 15px; color: var(--dark-navy); }
+
+.member-label { font-size: 11px; font-weight: 800; letter-spacing: 1.5px; color: var(--text-gray); text-transform: uppercase; margin-bottom: 10px; }
+.member-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.member-list li { font-size: 14px; color: var(--text-dark); padding-left: 22px; position: relative; }
+.member-list li::before { content: "\f007"; font-family: "Font Awesome 6 Free"; font-weight: 900; position: absolute; left: 0; font-size: 11px; color: var(--primary-green); top: 3px; }
+
+@media (max-width: 1000px) {
+    .bph-grid, .division-cards { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+    .page-header { padding: 130px 6% 65px; }
+    .profile-section { padding: 70px 6%; }
+    .bph-grid, .division-cards { grid-template-columns: 1fr; }
+}
