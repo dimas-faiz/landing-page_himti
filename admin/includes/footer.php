@@ -1,0 +1,1 @@
+</div></div><script src="<?=e(app_url('assets/js/admin.js'))?>"></script></body></html>
